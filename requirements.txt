@@ -1,0 +1,23 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# ML/AI libraries
+torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.17.2 --index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.3.188
+
+# Image processing
+Pillow==11.0.0
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+scikit-image==0.24.0
+
+# Utilities
+requests==2.32.5
+pydantic==2.5.0
+gdown==5.2.0
+
+# Optional performance boost
+psutil==7.0.0

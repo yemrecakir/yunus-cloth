@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+uploads/
+static/
+output/
+temp_*
+*.log
+
+# Model files (too large for git - download separately)
+models/saved_models/*.pth
+
+# Test outputs
+test_outputs/
+clothes_only/
+fashion_output/
+fashion_regions/
+fashion_no_bg/
+
+# YOLOv8 models (downloaded at runtime)
+yolov8*.pt
+runs/
+
+# Temporary files
+*.tmp
+*.temp
