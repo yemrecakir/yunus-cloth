@@ -35,13 +35,7 @@ RUN mkdir -p uploads static
 
 # Download U2-Net model weights
 RUN mkdir -p models/saved_models && \
-    python -c "
-import gdown
-import os
-print('Downloading U2-Net model...')
-gdown.download('https://drive.google.com/uc?id=1ao1ovG1Qtx4b7EoskHXmi2E9rp5CHLcZ', 'models/saved_models/u2net.pth', quiet=False)
-print('U2-Net model downloaded!')
-"
+    python -c "import gdown; import os; print('Downloading U2-Net model...'); gdown.download('https://drive.google.com/uc?id=1ao1ovG1Qtx4b7EoskHXmi2E9rp5CHLcZ', 'models/saved_models/u2net.pth', quiet=False); print('U2-Net model downloaded!')"
 
 # Download YOLOv8 model (cache it in the image)  
 RUN python -c "from ultralytics import YOLO; YOLO('yolov8s.pt')"
